@@ -1,0 +1,8 @@
+{
+  "exchange": "hyperliquid",
+  "symbols": ["BTC", "ETH", "SOL"],
+  "threshold_apr_pct": 50,
+  "cooldown_minutes": 120,
+  "poll_interval_seconds": 300,
+  "state_file": ".fundingradar_lite_state.json"
+}

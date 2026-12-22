@@ -1,0 +1,5 @@
+.env
+config.json
+__pycache__/
+*.pyc
+.fundingradar_lite_state.json*
